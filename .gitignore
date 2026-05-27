@@ -1,0 +1,60 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-*/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.zed/
+
+# Env / secrets (never commit)
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Project-local data
+chroma_db/
+data/
+logs/
+*.log
+redis-data/
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# uv
+uv.lock.bak
+
+# Personal working docs (kept local, not in the public repo)
+PLAN.md
+CLAUDE.md
