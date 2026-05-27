@@ -69,7 +69,6 @@ Python 3.13 (via uv), FastAPI + Pydantic v2, LangChain 1.x, Chroma (local file),
 
 ## Quickstart
 
-![wiki-rag demo](wiki-rag.gif)
 
 ```bash
 git clone https://github.com/meowyx/wiki-rag && cd wiki-rag
@@ -86,6 +85,11 @@ uv run uvicorn wiki_rag.main:app
 ```
 
 Open http://localhost:8000.
+
+Here's how it works:
+
+![wiki-rag demo](wiki-rag.gif)
+
 
 ## Day to day
 
